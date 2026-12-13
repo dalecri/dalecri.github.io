@@ -968,7 +968,14 @@ const PROJECTS=[
   did:{en:"Built a voxel island in the browser where tasks are planted as you add them, with an ambience panel for rain, wind, fog and brightness.",fr:"J'ai créé une île en voxels dans le navigateur où chaque tâche ajoutée est plantée, avec un panneau d'ambiance pour la pluie, le vent, le brouillard et la luminosité."},
   tags:["3D","Creative coding","Productivity"]},
 
- {id:"captions",demo:"https://dalecri.github.io/Twostorycaptions/",repo:"https://github.com/dalecri/Twostorycaptions",name:"TwoStoryCaptions",cat:"tools",status:"live",
+ {id:"littlefolders",demo:"https://heycristobal.com/tools/little-folders/",repo:"",name:"Little Folders",cat:"apps",status:"live",
+   kind:{en:"Thought organizer",fr:"Organisateur de pensées"},
+   line:{en:"A tiny folder-based organizer for your thoughts, notes, lists and little finds.",fr:"Un petit organisateur en dossiers pour vos pensées, notes, listes et trouvailles."},
+   thumb:'<div class="win"><i>📁 Little Folders</i><span>💭 Ideas · 🛒 Lists · 📸 Finds</span><s>Saved on this device</s></div>',
+   problem:{en:"Notes apps grow into endless feeds where small thoughts get buried and hard to find again.",fr:"Les applications de notes deviennent des fils sans fin où les petites pensées se perdent."},
+   did:{en:"Built a local-first organizer where thoughts live in little emoji folders, mixing notes, checklists, photos and links, with search and pinned folders. Everything stays saved on your device.",fr:"J'ai créé un organisateur local où les pensées vivent dans de petits dossiers emoji, mêlant notes, listes, photos et liens, avec recherche et dossiers épinglés. Tout reste sur votre appareil."},
+   tags:["Productivity","Local-first","HTML / CSS / JS"]},
+   {id:"captions",demo:"https://dalecri.github.io/Twostorycaptions/",repo:"https://github.com/dalecri/Twostorycaptions",name:"TwoStoryCaptions",cat:"tools",status:"live",
   kind:{en:"Content planner",fr:"Planificateur de contenu"},
   line:{en:"Plans posts and drafts captions for the TwoStoryTails accounts.",fr:"Planifie les publications et rédige les légendes pour TwoStoryTails."},
   thumb:'<div class="win"><i>Mon · Upstairs</i><span>Ramses supervises the laundry</span><s>Caption draft ready</s></div>',
@@ -983,6 +990,7 @@ const STATUS={live:{en:"Live",fr:"En ligne"},wip:{en:"In progress",fr:"En cours"
 ES_P.voxel={"kind": "App de tareas 3D", "line": "Una isla 3D tranquila donde cada tarea que plantas hace crecer el jardín.", "problem": "Las listas de tareas se sienten como obligaciones y es fácil dejar de abrirlas.", "did": "Construí una isla de vóxeles en el navegador donde las tareas se plantan al agregarlas, con un panel de ambiente para lluvia, viento, niebla y brillo."};
 ES_P.pomodoro={"kind": "Temporizador de concentración", "line": "Un temporizador pomodoro acogedor donde una isla jardín de vóxeles crece mientras trabajas.", "problem": "Los temporizadores de concentración son fáciles de ignorar y nada muestra las horas que dedicas.", "did": "Construí un temporizador pomodoro donde cada sesión hace crecer una planta en una isla isométrica, con un diario de bichitos, una tienda de monedas y una app para Android hecha con Capacitor."};
 ES_P.lofi={"kind": "Creador de habitaciones acogedoras", "line": "Crea pequeñas habitaciones isométricas de vóxeles, enciende las lámparas, pon un disco y deja que los gatos paseen.", "problem": "Quería un pequeño espacio tranquilo para decorar, sin la exigencia de un juego completo.", "did": "Construí un creador de habitaciones de vóxeles con más de 100 piezas interactivas, música lofi generativa, ciclo de día y noche, versiones en vóxeles de mis cuatro gatos paseando y una app para Android hecha con Capacitor."};
+ES_P.littlefolders={"kind": "Organizador de ideas", "line": "Un pequeño organizador en carpetas para tus ideas, notas, listas y hallazgos.", "problem": "Las apps de notas se vuelven feeds infinitos donde las ideas pequeñas se pierden.", "did": "Construí un organizador local donde las ideas viven en pequeñas carpetas con emojis, mezclando notas, listas, fotos y enlaces, con búsqueda y carpetas fijadas. Todo se guarda en tu dispositivo."};
 PROJECTS.forEach(p=>{const e=ES_P[p.id]; if(e) for(const k in e) if(p[k]) p[k].es=e[k];});
 CATS.all.es="Todo";CATS.apps.es="Apps";CATS.tools.es="Herramientas";CATS.games.es="Juegos";
 STATUS.live.es="En línea";STATUS.wip.es="En progreso";STATUS.game.es="Juego";
