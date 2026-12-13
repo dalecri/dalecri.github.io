@@ -928,7 +928,14 @@ const PROJECTS=[
   did:{en:"Built a complete chess game in a single HTML file: an isometric canvas board, character sprites drawn entirely in code with idle, walk and capture animations, the full rules (castling, en passant, promotion), a simple built-in opponent, and five switchable themes.",fr:"J'ai créé un jeu d'échecs complet dans un seul fichier HTML : plateau isométrique en canvas, personnages dessinés entièrement par code avec animations d'attente, de marche et de capture, les règles complètes (roque, prise en passant, promotion), un adversaire intégré simple et cinq thèmes interchangeables."},
   tags:["Game","Canvas","Creative coding"]},
 
- {id:"pomodoro",demo:"https://dalecri.github.io/pomodoro-terrarium/",repo:"https://github.com/dalecri/pomodoro-terrarium",name:"Pomodoro Terrarium",cat:"apps",status:"live",
+ {id:"gameyabout",demo:"https://heycristobal.com/visualizations/Gameboy-about-me/",repo:"",name:"Gamey About",cat:"games",status:"live",
+   kind:{en:"Playable about-me",fr:"À propos jouable"},
+   line:{en:"An about-me page living inside a Game Boy: walk around Labelle, meet the cats, find all 15 stars.",fr:"Une page à propos dans un Game Boy : promenez-vous à Labelle, rencontrez les chats, trouvez les 15 étoiles."},
+   thumb:'<div class="win"><i>🎮 Gamey About</i><span>heycristobal COLOR</span><s>▶ START · ★ 0/15</s></div>',
+   play:{en:"Explore a tiny Game Boy world about me: my work, my cats and my corner of Quebec, collecting 15 stars along the way.",fr:"Explorez un petit monde Game Boy à mon sujet : mon travail, mes chats et mon coin du Québec, en ramassant 15 étoiles."},
+   controls:{en:"Use the D-pad or arrow keys to walk, A to interact. Works with touch on the console buttons too.",fr:"Utilisez la croix directionnelle ou les flèches pour marcher, A pour interagir. Les boutons tactiles fonctionnent aussi."},
+   tags:["Game","Pixel art","Creative coding"]},
+   {id:"pomodoro",demo:"https://dalecri.github.io/pomodoro-terrarium/",repo:"https://github.com/dalecri/pomodoro-terrarium",name:"Pomodoro Terrarium",cat:"apps",status:"live",
   kind:{en:"Focus timer",fr:"Minuteur de concentration"},
   line:{en:"A cozy pomodoro timer where a voxel garden island grows while you work.",fr:"Un minuteur pomodoro douillet où une île-jardin en voxels pousse pendant que vous travaillez."},
   thumb:'<div class="win"><i>Pomodoro Terrarium</i><span>A mystery seed is sprouting…</span><s>Focus 25:00</s></div>',
@@ -991,6 +998,7 @@ ES_P.voxel={"kind": "App de tareas 3D", "line": "Una isla 3D tranquila donde cad
 ES_P.pomodoro={"kind": "Temporizador de concentración", "line": "Un temporizador pomodoro acogedor donde una isla jardín de vóxeles crece mientras trabajas.", "problem": "Los temporizadores de concentración son fáciles de ignorar y nada muestra las horas que dedicas.", "did": "Construí un temporizador pomodoro donde cada sesión hace crecer una planta en una isla isométrica, con un diario de bichitos, una tienda de monedas y una app para Android hecha con Capacitor."};
 ES_P.lofi={"kind": "Creador de habitaciones acogedoras", "line": "Crea pequeñas habitaciones isométricas de vóxeles, enciende las lámparas, pon un disco y deja que los gatos paseen.", "problem": "Quería un pequeño espacio tranquilo para decorar, sin la exigencia de un juego completo.", "did": "Construí un creador de habitaciones de vóxeles con más de 100 piezas interactivas, música lofi generativa, ciclo de día y noche, versiones en vóxeles de mis cuatro gatos paseando y una app para Android hecha con Capacitor."};
 ES_P.littlefolders={"kind": "Organizador de ideas", "line": "Un pequeño organizador en carpetas para tus ideas, notas, listas y hallazgos.", "problem": "Las apps de notas se vuelven feeds infinitos donde las ideas pequeñas se pierden.", "did": "Construí un organizador local donde las ideas viven en pequeñas carpetas con emojis, mezclando notas, listas, fotos y enlaces, con búsqueda y carpetas fijadas. Todo se guarda en tu dispositivo."};
+ES_P.gameyabout={"kind": "Sobre mí jugable", "line": "Una página sobre mí dentro de una Game Boy: camina por Labelle, conoce a los gatos y encuentra las 15 estrellas.", "play": "Explora un pequeño mundo Game Boy sobre mí: mi trabajo, mis gatos y mi rincón de Quebec, recogiendo 15 estrellas.", "controls": "Usa la cruceta o las flechas para caminar y A para interactuar. También funciona tocando los botones de la consola."};
 PROJECTS.forEach(p=>{const e=ES_P[p.id]; if(e) for(const k in e) if(p[k]) p[k].es=e[k];});
 CATS.all.es="Todo";CATS.apps.es="Apps";CATS.tools.es="Herramientas";CATS.games.es="Juegos";
 STATUS.live.es="En línea";STATUS.wip.es="En progreso";STATUS.game.es="Juego";
