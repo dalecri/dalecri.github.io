@@ -155,6 +155,10 @@ button:active>.plus{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in sr
 .keyb:active{transform:translateY(6px);box-shadow:0 0 0 color-mix(in srgb,var(--key) 80%,#4a3a20),0 3px 7px color-mix(in srgb,var(--deep) 48%,transparent)}
 footer{grid-column:1/-1;font-size:15px;padding-top:40px}
 .spot{display:none}
+/* some browsers can't draw 3D (locked work computers, for example): they get still pictures of the phone */
+.no3d :is(.hero,.call,.end){position:relative}
+.no3d .spot{display:block;position:absolute;right:var(--edge);bottom:0;width:44%;height:88%;max-height:860px;background:url("assets/home/phone-call.webp") right bottom/contain no-repeat}
+.no3d .hero .spot{background-image:url("assets/home/phone-hero.webp")}
 
 /* =====================================================================
    8. PHONES AND SMALL TABLETS: the phone gets its own window above the words
@@ -168,6 +172,8 @@ footer{grid-column:1/-1;font-size:15px;padding-top:40px}
   #ask{padding-top:.55em;min-height:3em;max-width:none;font-size:clamp(23px,6.4vw,42px)}
   .lines a{font-size:clamp(25px,7vw,44px)}
   .spot{display:block}
+  .no3d .spot{position:static;width:auto;max-height:none;margin:12px 0;background-position:center;-webkit-mask-image:linear-gradient(#000 90%,transparent);mask-image:linear-gradient(#000 90%,transparent)}
+  .no3d .hero .spot{height:auto}
   .call,.end{grid-template-columns:minmax(0,1fr);min-height:0;padding:0 var(--edge) 84px}
   .call .spot,.end .spot{height:min(118vw,64svh)}
   .end{grid-template-rows:auto auto auto;padding-bottom:24px}
